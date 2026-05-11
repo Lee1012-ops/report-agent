@@ -1,0 +1,17 @@
+{
+  "bots": [
+    {
+      "id": "personal",
+      "name": "测试群",
+      "url_env": "LARK_WEBHOOK_URL",
+      "keyword_env": "LARK_KEYWORD"
+    },
+    {
+      "id": "team",
+      "name": "CyberSCI",
+      "url_env": "LARK_WEBHOOK_URL_2",
+      "keyword_env": "LARK_KEYWORD_2"
+    }
+  ],
+  "default": "personal"
+}

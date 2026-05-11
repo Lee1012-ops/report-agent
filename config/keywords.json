@@ -1,0 +1,39 @@
+{
+  "core": [
+    "DeSci", "decentralized science", "去中心化科研",
+    "AI agent", "onchain agent", "crypto AI", "autonomous agent",
+    "IP-NFT", "research tokenization", "science DAO", "VitaDAO", "ResearchHub",
+    "Data DAO", "data marketplace", "data union"
+  ],
+  "infra": [
+    "decentralized compute", "DePIN", "Render", "Akash", "io.net",
+    "Bittensor", "subnet", "decentralized training", "decentralized inference",
+    "ZKML", "zero-knowledge ML", "verifiable inference", "proof of inference",
+    "federated learning"
+  ],
+  "science": [
+    "AI4Science", "AI for Science", "AlphaFold", "drug discovery",
+    "open science", "preprint", "open access", "reproducibility",
+    "BioTech DAO", "longevity DAO", "DeBio", "Pump.science"
+  ],
+  "industry": [
+    "Anthropic", "OpenAI", "xAI", "DeepMind", "Mistral",
+    "a16z", "Paradigm", "Multicoin", "Sequoia", "Benchmark",
+    "Y Combinator", "spin-off", "spinoff", "lab-to-startup",
+    "Messari", "Galaxy", "AI Index"
+  ],
+  "policy": [
+    "AI regulation", "data compliance", "crypto regulation",
+    "SEC", "MiCA", "research ethics", "AI Act"
+  ],
+  "people": [
+    "Karpathy", "Yann LeCun", "Yi Tay", "Demis Hassabis",
+    "Sam Altman", "Dario Amodei", "Ilya Sutskever"
+  ],
+  "evals": [
+    "MMLU", "GPQA", "SWE-bench", "Aider", "HumanEval",
+    "HarmBench", "TrustLLM", "red team",
+    "RULER", "LongBench", "needle in a haystack",
+    "Chatbot Arena", "LMSYS", "Artificial Analysis", "LiveBench"
+  ]
+}

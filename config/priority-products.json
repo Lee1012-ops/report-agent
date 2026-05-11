@@ -1,0 +1,49 @@
+{
+  "tier_a_desci": {
+    "description": "Web3 × 科学：DeSci 产品和协议",
+    "products": [
+      "VitaDAO", "ResearchHub", "Pump.science", "Molecule.to", "Molecule",
+      "BIO Protocol", "AthenaDAO", "Cerebrum DAO", "PsyDAO", "ValleyDAO",
+      "HairDAO", "CryoDAO", "LongCovid Labs",
+      "IP-NFT", "IPNFT", "BioDAO", "Science DAO",
+      "Genomes.io", "DeBio Network", "Lab DAO", "GenomesDAO",
+      "DeSci Labs", "DeSci World", "DeSci.global",
+      "Decentralized Science", "Open Science DAO",
+      "Bittensor science subnet", "OriginTrail",
+      "Glow Foundation", "ProtocolAI", "AxonDAO"
+    ],
+    "concepts": [
+      "tokenized research", "research tokenization", "decentralized peer review",
+      "decentralized clinical trial", "open science blockchain",
+      "science funding DAO", "longevity DAO"
+    ]
+  },
+  "tier_b_research_ai": {
+    "description": "科研辅助 AI 工具",
+    "products": [
+      "Elicit", "Consensus.app", "Consensus AI", "Scite.ai", "Scite",
+      "SciSpace", "Scholar GPT", "ScholarAI", "Researcher.app",
+      "Iris.ai", "Genei", "Paperguide", "Inciteful",
+      "AlphaXiv", "Semantic Scholar", "ArXiv Sanity",
+      "FutureHouse", "Crossbeam", "PaperQA",
+      "Undermind", "Resarch Rabbit", "Connected Papers",
+      "Deep Research", "OpenAI Deep Research", "Gemini Deep Research",
+      "Perplexity Pro Research", "Claude Research",
+      "ChatPaper", "豆包学术", "知乎直答", "WPS 文献助手", "墨问 AI",
+      "Coral AI", "Notebook LM", "NotebookLM",
+      "Quark Scholar"
+    ],
+    "concepts": [
+      "AI research assistant", "literature review AI", "scientific copilot",
+      "AI for science", "AI4Science", "research agent",
+      "paper summarization AI", "citation graph AI"
+    ]
+  },
+  "commercialization_stages": {
+    "5_paid_revenue": "已上线 + 付费用户/营收清晰 + 重大事件（融资/合作/重大功能/重要团队变动）",
+    "4_live_growing": "已上线 + 公测/付费增长 + 常规更新",
+    "3_beta_pilot": "Beta / 路演 / 概念验证 / 高管发声",
+    "2_indirect": "纯 AI 或纯 Web3 或纯科研，与上述两条主线有间接关联",
+    "1_unrelated": "完全无关或边缘"
+  }
+}

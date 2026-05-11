@@ -1,0 +1,28 @@
+{
+  "rss": [
+    { "name": "Smol AI News", "url": "https://buttondown.email/ainews/rss", "category": "twitter-digest" },
+    { "name": "TLDR AI", "url": "https://tldr.tech/api/rss/ai", "category": "twitter-digest" },
+
+    { "name": "a16z Podcast", "url": "https://feeds.simplecast.com/JGE3yC0V", "category": "vc" },
+    { "name": "Sequoia Perspectives", "url": "https://www.sequoiacap.com/feed/", "category": "vc" },
+    { "name": "Y Combinator Blog", "url": "https://www.ycombinator.com/blog/rss", "category": "vc" },
+
+    { "name": "Latent Space", "url": "https://www.latent.space/feed", "category": "podcast" },
+    { "name": "Lex Fridman", "url": "https://lexfridman.com/feed/podcast/", "category": "podcast" },
+    { "name": "Import AI", "url": "https://importai.substack.com/feed", "category": "podcast" },
+
+    { "name": "HuggingFace Blog", "url": "https://huggingface.co/blog/feed.xml", "category": "tech" },
+    { "name": "LangChain Changelog", "url": "https://changelog.langchain.com/feed.xml", "category": "tech" },
+    { "name": "OpenAI Blog", "url": "https://openai.com/news/rss.xml", "category": "tech" },
+
+    { "name": "Techmeme", "url": "https://www.techmeme.com/feed.xml", "category": "news" },
+
+    { "name": "The Block", "url": "https://www.theblock.co/rss.xml", "category": "web3" },
+    { "name": "Decrypt", "url": "https://decrypt.co/feed", "category": "web3" },
+    { "name": "Bankless", "url": "https://www.bankless.com/feed", "category": "web3" }
+  ],
+  "scrape": [
+    { "name": "GitHub Trending", "type": "github-trending", "category": "tech" },
+    { "name": "HuggingFace Daily Papers", "type": "hf-papers", "category": "tech" }
+  ]
+}

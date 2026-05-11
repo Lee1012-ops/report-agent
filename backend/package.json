@@ -1,0 +1,21 @@
+{
+  "name": "report-agent-backend",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "fetch:now": "node src/cli-fetch.js"
+  },
+  "dependencies": {
+    "openai": "^4.67.3",
+    "@extractus/article-extractor": "^8.0.16",
+    "better-sqlite3": "^11.3.0",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "node-cron": "^3.0.3",
+    "rss-parser": "^3.13.0"
+  }
+}

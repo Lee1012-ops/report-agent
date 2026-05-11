@@ -1,0 +1,42 @@
+{
+  "queries": [
+    "\"DeSci\" OR \"decentralized science\"",
+    "\"IP-NFT\"",
+    "\"Science DAO\" OR VitaDAO OR ResearchHub",
+    "\"AI agent\" onchain",
+    "\"AI agent\" crypto",
+    "\"Data DAO\"",
+    "DePIN GPU",
+    "Bittensor subnet",
+    "\"ZKML\" OR \"verifiable inference\"",
+    "\"federated learning\" blockchain",
+    "\"AI4Science\" OR \"AI for Science\"",
+    "AlphaFold 3",
+    "\"open science\" tokenization",
+    "BioDAO OR \"biotech DAO\" OR \"longevity DAO\"",
+    "\"Pump.science\"",
+
+    "Anthropic funding",
+    "OpenAI funding",
+    "xAI funding",
+    "\"a16z crypto\" investment",
+    "\"Paradigm\" investment AI",
+    "Multicoin investment",
+    "\"Sequoia\" AI investment",
+
+    "Karpathy",
+    "\"Yann LeCun\"",
+    "\"Yi Tay\"",
+    "\"Demis Hassabis\"",
+
+    "LMSYS Arena leaderboard",
+    "SWE-bench",
+    "\"Artificial Analysis\" benchmark",
+    "GPQA benchmark",
+    "long context benchmark RULER",
+
+    "AI regulation",
+    "crypto AI regulation",
+    "MiCA AI"
+  ]
+}
